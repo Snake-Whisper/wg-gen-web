@@ -232,6 +232,8 @@ github.com/gin-contrib/static v1.1.9 h1:XuxuTaRKGjR3AuHsZUboYgD7uprF7VTF9weGFjam
 github.com/gin-contrib/static v1.1.9/go.mod h1:XpvMEoBW5hbC5YxJZ7Al4PiOB1TgUrxBucfDnYwsZhw=
 github.com/gin-contrib/static v1.1.10 h1:r6B1iK8QkFRliJnjFExi4iUK8fMN9EIwBRFf2p03Z9E=
 github.com/gin-contrib/static v1.1.10/go.mod h1:YIUapWZAfxylRMrvYEEV+Q80XxIfD++3jT9L3n7akUo=
+github.com/gin-contrib/static v1.1.11 h1:CJ8HORYHtOL3cr4FUinR13OtIAOSL6mEQckrB0hfhVQ=
+github.com/gin-contrib/static v1.1.11/go.mod h1:6LripCCP+Wtv0tyH3HXJZmmwYN48XcVNdXZ3xITFyAA=
 github.com/gin-gonic/gin v1.5.0/go.mod h1:Nd6IXA8m5kNZdNEHMBd93KT+mdY3+bewLgRvmCsR2Do=
 github.com/gin-gonic/gin v1.6.3/go.mod h1:75u5sXoLsGZoRN5Sgbi1eraJ4GU3++wFwWzhwvtwp4M=
 github.com/gin-gonic/gin v1.7.7 h1:3DoBmSbJbZAWqXJC3SLjAPfutPJJRN1U5pALB7EeTTs=
