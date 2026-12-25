@@ -20,7 +20,7 @@
   "devDependencies": {
     "@vue/cli-plugin-router": "~5.0.8",
     "@vue/cli-service": "^5.0.8",
-    "sass": "^1.48.0",
+    "sass": "^2.0.0",
     "sass-loader": "^17.0.0",
     "vue-cli-plugin-vuetify": "^2.4.5",
     "vue-template-compiler": "^2.6.14",
